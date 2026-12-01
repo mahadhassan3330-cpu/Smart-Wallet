@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Smart Wallet</string>
+    <string name="tagline">Personal Finance &amp; Expense Tracker</string>
+
+    <!-- Authentication Strings -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to manage your finances</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Start tracking your expenses today</string>
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_subtitle">Enter your registered email to reset</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Set a new password for your account</string>
+
+    <string name="label_name">Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="label_new_password">New Password</string>
+
+    <string name="hint_name">John Doe</string>
+    <string name="hint_email">user@example.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_confirm_password">••••••••</string>
+
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_send_code">Send Recovery Link</string>
+    <string name="btn_reset_password">Update Password</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="btn_save">Save Transaction</string>
+
+    <string name="link_forgot_password">Forgot Password?</string>
+    <string name="link_no_account">Don\'t have an account? Register</string>
+    <string name="link_already_account">Already have an account? Login</string>
+    <string name="link_back_login">Back to Login</string>
+
+    <!-- Validation Error Strings -->
+    <string name="err_empty_email">Email is required</string>
+    <string name="err_invalid_email">Enter a valid email address</string>
+    <string name="err_empty_password">Password is required</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_empty_name">Full name is required</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="err_invalid_credentials">Invalid email or password</string>
+    <string name="err_empty_title">Title is required</string>
+    <string name="err_empty_amount">Amount is required</string>
+    <string name="err_invalid_amount">Enter a valid amount</string>
+
+    <!-- Navigation & Menu Strings -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">My Profile</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_header_title">Smart Wallet User</string>
+    <string name="nav_header_subtitle">user@smartwallet.com</string>
+
+    <!-- Dashboard Strings -->
+    <string name="dash_total_balance">Total Balance</string>
+    <string name="dash_total_income">Income</string>
+    <string name="dash_total_expense">Expense</string>
+    <string name="dash_add_expense">Add Transaction</string>
+    <string name="dash_view_transactions">View History</string>
+    <string name="dash_view_analytics">Analytics</string>
+    <string name="dash_user_profile">My Profile</string>
+    <string name="dash_recent_transactions">Recent Activity</string>
+    <string name="dash_quick_modules">Quick Modules</string>
+
+    <!-- Add Transaction Strings -->
+    <string name="add_transaction_title">Add New Transaction</string>
+    <string name="edit_transaction_title">Edit Transaction</string>
+    <string name="label_trans_title">Title / Description</string>
+    <string name="label_trans_amount">Amount ($)</string>
+    <string name="label_trans_type">Type</string>
+    <string name="label_trans_category">Category</string>
+    <string name="label_trans_date">Date</string>
+    <string name="hint_trans_title">e.g. Grocery Shopping</string>
+    <string name="hint_trans_amount">0.00</string>
+
+    <!-- Tab Strings -->
+    <string name="tab_all">All</string>
+    <string name="tab_income">Income</string>
+    <string name="tab_expense">Expenses</string>
+
+    <!-- Menu Action Strings -->
+    <string name="menu_search">Search</string>
+    <string name="menu_sort">Sort by Date</string>
+    <string name="menu_refresh">Refresh Data</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About App</string>
+    <string name="menu_edit">Edit Transaction</string>
+    <string name="menu_delete">Delete Transaction</string>
+    <string name="menu_details">View Details</string>
+    <string name="menu_share">Share</string>
+
+    <!-- Feedback Strings -->
+    <string name="msg_recovery_sent">Password recovery email sent (Simulated)</string>
+    <string name="msg_password_reset_success">Password updated successfully! Please login.</string>
+    <string name="msg_register_success">Account created successfully! Please login.</string>
+    <string name="msg_login_success">Welcome back!</string>
+    <string name="msg_trans_added">Transaction saved!</string>
+    <string name="msg_trans_deleted">Transaction deleted</string>
+    <string name="msg_logged_out">Logged out successfully</string>
+    <string name="msg_no_transactions">No transactions found</string>
+</resources>

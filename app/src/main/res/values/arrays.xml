@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="transaction_types">
+        <item>Expense</item>
+        <item>Income</item>
+    </string-array>
+
+    <string-array name="categories_expense">
+        <item>Food &amp; Dining</item>
+        <item>Shopping</item>
+        <item>Transportation</item>
+        <item>Bills &amp; Utilities</item>
+        <item>Entertainment</item>
+        <item>Health &amp; Fitness</item>
+        <item>Education</item>
+        <item>Other Expense</item>
+    </string-array>
+
+    <string-array name="categories_income">
+        <item>Salary</item>
+        <item>Freelance</item>
+        <item>Investment</item>
+        <item>Gift &amp; Bonus</item>
+        <item>Other Income</item>
+    </string-array>
+</resources>
